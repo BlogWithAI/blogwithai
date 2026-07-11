@@ -1,0 +1,21 @@
+# Hugo
+/public/
+/resources/
+
+# Node.js
+/node_modules/
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+
+# Lokale Entwicklung
+.env
+*.swp
+*.bak
+
+# Hugo-Themes (falls extern)
+themes/hugo-*
+
+# Github
+.github/workflows/
